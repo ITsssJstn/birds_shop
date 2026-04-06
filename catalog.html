@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мир Птиц - Каталог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+        </ul>
+    </nav>
+    <hr>
+    
+    <h2>Каталог птиц</h2>
+
+    <div class="filter-section">
+        <label for="filter">Фильтр по видам: </label>
+        <select id="filter">
+            <option value="all">Все птицы</option>
+            <option value="predator">Дневные хищники</option>
+            <option value="owl">Совообразные</option>
+        </select>
+    </div>
+
+    <div class="shop-container">
+        <div id="catalog-container" class="catalog-container"></div>
+
+        <aside class="cart-section">
+            <h3>🛒 Корзина</h3>
+            <ul id="cart-items">
+                </ul>
+            <p class="total-price">Итого: <span id="cart-total">0</span> руб.</p>
+            <button id="pay-btn" class="action-btn">Оплатить</button>
+        </aside>
+    </div>
+
+    <hr>
+    <footer><p>&copy; 2026 Маркушин Владислав</p></footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

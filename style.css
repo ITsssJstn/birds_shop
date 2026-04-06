@@ -1,0 +1,183 @@
+/* Базовые стили из старого кода */
+body { 
+    font-family: Arial, sans-serif; 
+    margin: 0 auto; 
+    max-width: 800px; 
+    padding: 20px; 
+    /* 2. Фон на всех страницах в палитре RGB */
+    background-color: rgb(245, 248, 250); 
+}
+
+/* 3. Меню сайта */
+nav ul { 
+    /* Убираем маркеры списка */
+    list-style-type: none; 
+    padding: 10px; 
+    background: rgb(230, 230, 230); 
+    border-radius: 5px; 
+}
+
+nav ul li { 
+    display: inline; 
+    margin-right: 15px; 
+}
+
+/* Стили для ссылок меню */
+nav ul li a { 
+    text-decoration: none; 
+    color: rgb(30, 30, 30); /* Цвет текста */
+    font-size: 16px;        /* Размер шрифта */
+    font-weight: bold;      /* Начертание шрифта */
+    font-family: 'Courier New', Courier, monospace;
+}
+
+nav ul li a:hover { 
+    color: rgb(0, 123, 255); 
+}
+
+/* Общие элементы */
+footer { margin-top: 50px; text-align: center; font-size: 0.9em; color: rgb(100, 100, 100); }
+.hero-img { width: 100%; height: auto; border-radius: 8px; margin-top: 20px; }
+.catalog-container { display: flex; justify-content: space-between; margin-top: 20px; }
+.catalog-item { width: 48%; border: 1px solid rgb(200, 200, 200); padding: 10px; border-radius: 10px; text-align: center; box-sizing: border-box; background-color: rgb(255, 255, 255); }
+.catalog-item img { width: 100%; height: 200px; object-fit: cover; border-radius: 5px; }
+.catalog-item a { display: block; margin-top: 10px; font-weight: bold; color: rgb(0, 123, 255); text-decoration: none; }
+.main-img { border: 3px solid rgb(51, 51, 51); border-radius: 8px; transition: 0.3s; }
+.main-img:hover { opacity: 0.8; }
+
+/* 4. Страница «Товар каталога» */
+
+/* Заголовки (Краткое описание, Характеристики, Подробное описание) */
+.item-heading {
+    color: rgb(0, 0, 0); /* Цвет текста черный */
+    font-size: 18px;     /* Размер шрифта 18px */
+    font-weight: 400;    /* Насыщенность шрифта 400 */
+    background-color: rgb(220, 235, 245); /* Цвет фона по желанию в RGB */
+    padding: 5px 10px;
+    border-radius: 3px;
+}
+
+/* Для краткого описания товара */
+.short-desc {
+    color: rgb(80, 80, 80); /* Цвет текста по желанию в RGB */
+    font-size: 14px;        /* Размер шрифта 14px */
+    font-style: italic;     /* Начертание шрифта italic */
+    line-height: 16px;      /* Высота текста 16px */
+}
+
+/* Для подробного описания товара */
+.detailed-desc {
+    color: rgb(40, 40, 40); /* Цвет текста по желанию в RGB */
+    font-size: 16px;        /* Размер шрифта 16px */
+    font-weight: 400;       /* Насыщенность 400 */
+    line-height: 24px;      /* Высота текста 24px */
+    text-align: left;       /* Расположение по левому краю */
+}
+
+/* Для списка характеристик товара */
+.char-list {
+    /* Стили, отличные от всего остального текста */
+    background-color: rgb(255, 250, 240);
+    border-left: 4px solid rgb(255, 165, 0);
+    padding: 15px 15px 15px 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    /* Маркеры в виде произвольного изображения (иконка пера) */
+    list-style-image: url('https://img.icons8.com/color/16/000000/feather.png');
+}
+
+.char-list li {
+    margin-bottom: 8px;
+}
+
+/* --- Стили для магазина и корзины --- */
+
+.shop-container {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+#catalog-container {
+    flex: 3; /* Каталог занимает больше места */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.catalog-item {
+    width: 48%;
+    /* Твои старые стили для карточки сохраняются */
+    border: 1px solid rgb(200, 200, 200); 
+    padding: 10px; 
+    border-radius: 10px; 
+    text-align: center; 
+    box-sizing: border-box; 
+    background-color: rgb(255, 255, 255);
+}
+
+.cart-section {
+    flex: 1; /* Корзина занимает меньше места */
+    background-color: rgb(255, 255, 255);
+    border: 2px solid rgb(0, 123, 255);
+    border-radius: 10px;
+    padding: 15px;
+    position: sticky;
+    top: 20px;
+}
+
+#cart-items {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 15px 0;
+}
+
+#cart-items li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    padding: 8px 0;
+    font-size: 14px;
+}
+
+.filter-section {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: rgb(230, 230, 230);
+    border-radius: 5px;
+}
+
+.action-btn {
+    background-color: rgb(0, 123, 255);
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.action-btn:hover {
+    background-color: rgb(0, 86, 179);
+}
+
+.remove-btn {
+    background-color: rgb(220, 53, 69);
+    color: white;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    padding: 4px 8px;
+    font-size: 12px;
+}
+
+.remove-btn:hover {
+    background-color: rgb(180, 40, 55);
+}
+
+.total-price {
+    font-weight: bold;
+    font-size: 18px;
+}
