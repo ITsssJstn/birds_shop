@@ -20,6 +20,10 @@ const products = [
 
 // 2. Создаем массив корзины
 let cart = [];
+const savedCart = localStorage.getItem("cart");
+if (savedCart) {
+    cart = JSON.parse(savedCart);
+}
 
 // Получаем ссылки на DOM элементы
 const catalogContainer = document.getElementById('catalog-container');
@@ -55,6 +59,7 @@ const renderCatalog = (itemsToRender) => {
         });
     });
 };
+renderCart();
 
 // Функция добавления товара в массив корзины
 const addToCart = (productId) => {
@@ -88,6 +93,7 @@ const renderCart = () => {
             <button class="remove-btn" data-index="${index}">✖</button>
         `;
         cartItemsContainer.appendChild(li);
+        localStorage.setItem("cart", JSON.stringify(cart));
     });
 
     // Обновляем общую сумму
